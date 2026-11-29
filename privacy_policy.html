@@ -49,10 +49,10 @@
 </div>
 <div class="container">
   <h1 class="page-title">Privacy Policy</h1>
-  <p class="page-meta">Last updated: 13 October 2026 &nbsp;·&nbsp; Effective: 13 October 2026</p>
+  <p class="page-meta">Last updated: 29 November 2026 &nbsp;·&nbsp; Effective: 29 November 2026</p>
 
   <div class="intro-card">
-    <p>Zesti is built on the principle that you should know what's in your food — and what's in our app. This policy explains clearly what data we collect, why we collect it, and how it's used. We don't sell your data. We don't run ads. If you choose to tell us about health conditions or dietary needs to get more personalised results, that information is never used for anything other than that.</p>
+    <p>Zesti is built on the principle that you should know what's in your food — and what's in our app. This policy explains clearly what data we collect, why we collect it, and how it's used. We don't sell your data. We don't run ads. If you switch on a preference such as Gut health focus or Allergen alerts, we use it only to point things out in your results.</p>
   </div>
 
   <div class="section">
@@ -67,16 +67,18 @@
     <div class="section-title">What We Collect</div>
     <div class="card">
       <h3>Account information</h3>
-      <p>When you create an account, we collect your email address and a securely hashed password. We use Supabase for authentication — your password is never stored in plain text.</p>
+      <p>When you create an account, we collect your first name, your last name if you choose to give it, your email address and a securely hashed password. We use Supabase for authentication — your password is never stored in plain text.</p>
     </div>
     <div class="card">
-      <h3>Health preferences (sensitive information)</h3>
-      <p>You can optionally turn on health preferences in the app — currently Gut health focus, Allergen alerts, Synthetic colours and Artificial sweeteners. Zesti stores which of these switches you have turned on, against your account. When you scan a product, Zesti uses them to highlight the ingredients that matter to you — for example, with Gut health focus on it points out ingredients that some people with sensitive guts find troublesome, and with Allergen alerts on it warns you when a product contains one of the allergens you chose (you pick them from the list of allergens Australian food labels must declare, and we store your choices against your account). These highlights never change a product's score, which is the same for everyone. We do not ask for, record or verify a diagnosis, and a switch being on does not mean you have a condition — it means you've asked Zesti to pay closer attention to that area. Zesti can miss an allergen, and the product's label is the legal source, so always check the pack. The preferences available may change as we add new options, and we will update this policy when they do.</p>
-      <p style="margin-top:10px;">Because a preference like Gut health focus can say something about your health, we treat it as <strong>health information</strong>, which the Privacy Act classes as "sensitive information" and protects more strictly than ordinary personal information. We only collect it when you take a clear, deliberate action to turn a preference on — see <em>Sensitive Information &amp; Your Consent</em> below for how this works and how to withdraw it.</p>
+      <h3>Preferences (which can be sensitive information)</h3>
+      <p>You can optionally switch on Allergen alerts, Gut health focus, Sweeteners and Synthetic colours. Zesti stores which of these you have switched on, against your account. For Allergen alerts, you choose from the allergens Australian food labels must declare, and we store your choices too.</p>
+      <p style="margin-top:10px;">Gut health focus, Sweeteners and Synthetic colours point out ingredients that are on a list you can see in the app. They don't change what Zesti finds in a product or how an ingredient is rated, and an ingredient being on a list isn't a finding of harm.</p>
+      <p style="margin-top:10px;">Allergen alerts check the words on the ingredient list, any "Contains" or "May contain" statement Zesti can see and, for barcode scans, the allergens listed in the product database. Zesti can miss things. The product's label is the legal source, so always check the pack.</p>
+      <p style="margin-top:10px;">We do not ask for, record or verify a diagnosis. A switch being on does not mean you have a condition; it means you've asked Zesti to point something out. Because a choice such as Gut health focus or an allergen can still say something about your health, we treat it as <strong>health information</strong>, which the Privacy Act classes as "sensitive information" and protects more strictly than ordinary personal information. See <em>Sensitive Information &amp; Your Consent</em> below.</p>
     </div>
     <div class="card">
       <h3>Scan history</h3>
-      <p>When you scan a product, we store the product name, brand, scan date, scan method, the ingredient text we analysed, and the result. This is used to show your scan history within the app, and lets us re-check an old scan against our latest ingredient data when we improve it. When we can't recognise an ingredient on a product you scan, we also keep that ingredient's name, linked to your account, so we can add it to our database. We do not store images of food labels.</p>
+      <p>When you scan a product, we store the product name, brand, barcode if there is one, scan date, scan method, the ingredient text we analysed, and the result, along with the products you choose to save. This is used to show your history and saved products within the app, and lets us re-check an old scan against our latest ingredient data when we improve it. When we can't recognise an ingredient on a product you scan, we also keep that ingredient's name, linked to your account, so we can add it to our database. We do not store images of food labels.</p>
     </div>
     <div class="card">
       <h3>Scan allowance records</h3>
@@ -88,15 +90,19 @@
     </div>
     <div class="card">
       <h3>Community label scans</h3>
-      <p>When you scan the ingredient label of a product that has no ingredient list in our data sources, and you give the product a name, the ingredients we read from the label and the name you typed may be saved against that product's barcode so that other people scanning it see them too. Your photo and your account details are not shared. Please don't put personal information in a product name.</p>
+      <p>When you scan the ingredient label of a product that has no ingredient list in our data sources, and you give the product a name, the ingredients we read from the label and the name you typed may be saved against that product's barcode so that other people scanning it see them too. Your photo and your account details are not shared. Please don't put personal information in a product name. Because these shared entries aren't linked to your account, they stay if you delete it. Contact us if you need one changed or removed.</p>
     </div>
     <div class="card">
       <h3>Ingredient label photos (temporary)</h3>
       <p>If you use the label-scanning feature, the photo you take is sent to our OCR provider to extract the printed ingredient text (see OpenAI, below), and to our servers to match those ingredients against our database. The photo itself is not retained by Zesti after this processing completes.</p>
     </div>
     <div class="card">
+      <h3>Problem reports and support</h3>
+      <p>If you report a problem in the app, we store the type of problem, anything you write, and the product or ingredient it is about, linked to your account, so we can look into it and show you its progress. If you email us, we receive your email address and whatever you send.</p>
+    </div>
+    <div class="card">
       <h3>Technical and operational data</h3>
-      <p>Our infrastructure providers (Supabase, for our database and servers) automatically generate standard technical logs — such as request timestamps and error logs — for the purpose of operating, securing, and debugging the app. We do not currently use any dedicated analytics or usage-tracking service, and we do not build behavioural profiles from this data. If that changes in the future, we will update this policy first.</p>
+      <p>Our infrastructure providers automatically generate standard technical logs — such as request times, IP addresses, app and device software versions, and errors — for the purpose of operating, securing, and debugging the app. We do not currently use any dedicated analytics or usage-tracking service, and we do not build behavioural profiles from this data. If that changes in the future, we will update this policy first.</p>
     </div>
     <div class="highlight">
       <p><strong>We do not collect:</strong> your precise location, your contacts, biometric data, or advertising identifiers. We never see your payment details — subscription payments are handled entirely by Apple and RevenueCat (see below).</p>
@@ -108,11 +114,12 @@
     <div class="card">
       <p>Because health information receives special protection under Australian law, we want to be specific about how this works in Zesti:</p>
       <ul style="margin-top:10px;">
-        <li>Health preferences are entirely <strong>optional and off by default</strong>. We only record the switches you explicitly turn on — nothing is recorded for a preference you have not switched on.</li>
-        <li>Turning a health preference on is a deliberate, informed action, and we treat it as your <strong>consent</strong> to us collecting and using that specific piece of information for the purpose of personalising your ingredient scores.</li>
-        <li>You can review, change, or turn off any health preference at any time from the Profile tab. Turning a preference off stops it from affecting future scans, but does not retroactively change scores already recorded in your existing scan history.</li>
-        <li>We never use your health preferences for advertising, never sell or share them with third parties for their own purposes, and never use them to make any automated decision about you beyond the ingredient scoring you've asked for.</li>
-        <li>Deleting your account (Profile → Delete account) permanently deletes your health preferences along with the rest of your data, as described under Data Retention below.</li>
+        <li>Every preference is <strong>optional and off by default</strong>. We only record what you switch on or select.</li>
+        <li>Switching one on, or selecting an allergen, is a deliberate action, and we treat it as your <strong>consent</strong> to us collecting and using that information to point out ingredients and warn you about the allergens you chose.</li>
+        <li>You can change or switch off any preference at any time from the Profile tab. When you open a past scan, Zesti re-checks it using your current choices; a stored result you haven't reopened may still show a highlight from when it was last checked.</li>
+        <li>Switching Allergen alerts off stops the alerts but keeps the allergens you picked, so you don't have to pick them again. If you want them removed, unselect them before switching alerts off.</li>
+        <li>We never use your preferences for advertising, never sell or share them with third parties for their own purposes, and never use them to make any automated decision about you beyond the highlights and alerts you've asked for. The service providers below store or process information only to run Zesti.</li>
+        <li>Deleting your account (Profile → Delete account) deletes your preferences along with the rest of your account data, as described under Data Retention below.</li>
       </ul>
     </div>
   </div>
@@ -122,8 +129,10 @@
     <div class="card">
       <ul>
         <li>To provide the Zesti app and its scanning features</li>
-        <li>To personalise ingredient scores based on your health preferences</li>
-        <li>To maintain your scan history across devices</li>
+        <li>To point out ingredients and allergens you have asked about</li>
+        <li>To keep your scan history and saved products across devices</li>
+        <li>To send account emails, such as confirming your email address or resetting your password</li>
+        <li>To look into problem reports</li>
         <li>To process your subscription via RevenueCat (if you subscribe to Zesti Pro)</li>
         <li>To apply scan allowances and run the referral bonus</li>
         <li>To respond to support enquiries</li>
@@ -136,7 +145,7 @@
         <li>Sell it to third parties</li>
         <li>Target you with advertising</li>
         <li>Build a profile for marketing purposes</li>
-        <li>Make automated decisions about your health beyond the ingredient scoring you've asked for</li>
+        <li>Make automated decisions about your health</li>
       </ul>
     </div>
   </div>
@@ -148,15 +157,31 @@
     </div>
     <div class="card">
       <h3>Supabase</h3>
-      <p>We use Supabase for our database, authentication, and server functions. Your account data, scan history, and health preferences are stored securely with Supabase, protected by encryption in transit and at rest, with access controls that restrict each account to its own data. Supabase's privacy policy is available at supabase.com/privacy.</p>
+      <p>We use Supabase for our database, authentication, and server functions. Your account data, scan history, saved products, problem reports and preferences are stored securely with Supabase, protected by encryption in transit and at rest, with access controls that restrict each account to its own data. Supabase's privacy policy is available at supabase.com/privacy.</p>
     </div>
     <div class="card">
       <h3>OpenAI (United States)</h3>
-      <p>If you use the label-scanning feature, the photo you capture is sent to OpenAI's API (GPT-4o Vision) solely to extract the printed ingredient text from the image. This request is made from our server, not directly from your device. OpenAI's API does not use content submitted through the API to train its models by default, and the image is not retained by Zesti once extraction is complete. OpenAI's privacy policy is available at openai.com/privacy.</p>
+      <p>If you use the label-scanning feature, the photo you capture is sent to OpenAI's API (GPT-4o Vision) solely to extract the printed ingredient text from the image. This request is made from our server, not directly from your device. OpenAI says it does not use data sent through its API to train its models by default. It says it keeps abuse-monitoring logs, which may include content sent to it, for up to 30 days by default, and that it automatically scans images for child sexual abuse material and keeps any image that is flagged for manual review. Zesti itself does not keep the photo. OpenAI's privacy policy is available at openai.com/privacy.</p>
     </div>
     <div class="card">
       <h3>RevenueCat (United States)</h3>
-      <p>If you subscribe to Zesti Pro, your subscription is processed via RevenueCat. RevenueCat receives your Apple ID transaction information to validate your subscription. RevenueCat's privacy policy is available at revenuecat.com/privacy.</p>
+      <p>We use RevenueCat to manage Zesti Pro subscriptions. The app gives RevenueCat your Zesti account ID, which is a random identifier, and RevenueCat receives information about purchases made through Apple, along with basic technical information about your device, to confirm whether you have an active subscription. RevenueCat's privacy policy is available at revenuecat.com/privacy.</p>
+    </div>
+    <div class="card">
+      <h3>Resend</h3>
+      <p>We use Resend to send account emails, such as confirming your email address and resetting your password. Resend receives your email address and the content of those emails so it can deliver them. We do not use it to send marketing. Resend's privacy policy is available at resend.com/legal/privacy-policy.</p>
+    </div>
+    <div class="card">
+      <h3>Open Food Facts</h3>
+      <p>When you scan a barcode we don't already hold, our server looks it up in Open Food Facts (openfoodfacts.org), an open, community-built food database. The request contains the barcode and Zesti's contact address. It does not contain your account details.</p>
+    </div>
+    <div class="card">
+      <h3>Expo (app updates)</h3>
+      <p>The app uses Expo's update service to check for and download app updates. As with any internet request, Expo receives technical information such as your IP address, device platform and app version. Expo's privacy policy is available at expo.dev/privacy.</p>
+    </div>
+    <div class="card">
+      <h3>Email providers</h3>
+      <p>Emails you send to our getzesti.app addresses are forwarded by Cloudflare to a Google (Gmail) inbox, so both handle those messages.</p>
     </div>
     <div class="card">
       <h3>Apple App Store</h3>
@@ -167,7 +192,8 @@
   <div class="section">
     <div class="section-title">Data Retention</div>
     <div class="card">
-      <p>We retain your account data for as long as your account is active. If you delete your account, all personal data — including your scan history, health preferences, and account information — is permanently deleted within 30 days. You can delete your account at any time from the Profile tab in the app.</p>
+      <p>We keep your account data while your account is active. You can delete your account at any time from the Profile tab in the app. This deletes your account information, preferences, scan history, saved products, problem reports and referral records from our live database, and backup copies are deleted within 30 days.</p>
+      <p style="margin-top:10px;">Shared product entries made from label scans are not linked to your account and remain. Service providers may keep their own logs for the periods set out in their policies, including OpenAI's as described above. We keep support emails for as long as we need them to deal with your enquiry and meet our legal obligations.</p>
     </div>
   </div>
 
@@ -179,7 +205,7 @@
         <li>Access the personal information we hold about you</li>
         <li>Request correction of inaccurate information</li>
         <li>Request deletion of your account and data</li>
-        <li>Withdraw consent to any health preference at any time</li>
+        <li>Withdraw consent to any preference at any time</li>
         <li>Lodge a complaint with us first (privacy@getzesti.app), and if unresolved, with the Office of the Australian Information Commissioner (OAIC) at oaic.gov.au</li>
       </ul>
     </div>
@@ -202,7 +228,7 @@
   <div class="section">
     <div class="section-title">Health Information Disclaimer</div>
     <div class="highlight">
-      <p>Zesti provides general information about food additives and ingredients based on published research. This is <strong>not medical advice</strong>. Ingredient scores are for informational purposes only and should not be used to diagnose, treat, or manage any health condition. Always consult a qualified health professional for personal health decisions.</p>
+      <p>Zesti provides general information about food additives and ingredients based on published research. This is <strong>not medical advice</strong>. Ratings, highlights and allergen alerts are for information only, can be incomplete or wrong, and should not be used to diagnose, treat, or manage any health condition. Always consult a qualified health professional for personal health decisions.</p>
     </div>
   </div>
 
